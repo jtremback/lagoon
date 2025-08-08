@@ -1,0 +1,15 @@
+[package]
+name = "lagoon-prover"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+ark-std = "0.4"
+ark-ff = "0.4"
+ark-relations = "0.4"
+ark-bn254 = "0.4"
+ark-groth16 = "0.4"
+ark-r1cs-std = { version = "0.4", features = ["bn254"] }
+ark-crypto-primitives = { version = "0.4", default-features = false, features = ["sponge","crh","poseidon","r1cs"] }
+
+rand = "0.8"
